@@ -24,15 +24,17 @@ This images describes about the code used to display images and videos in the we
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http2.png)
 
-This is the output for the written code where it shows some images, text, videos, contact details etc.
+This is the output for the written code where it shows some images, text, videos, contact details etc. In the process of coding we have used many elements like heading tags, div, span, block elements, span elements, ordered list, image tags, video tags etc. 
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http3.png)
 
-
+In the following image we can see a youtube video is displayed. A video tag is used to play the video directly in the web page itself. Here we have to copy the embeded video link to us in the coding. 
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http4.png)
 
+By clicking the image the user should be directed to the new tab and display the location of that image in the documentation folder. This is achieved by pushing the documentation folder to the github and copying the link of the image  
+and copying in the href image tag.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http5.png)
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http6.png)
 
