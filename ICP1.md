@@ -37,6 +37,28 @@ and copying in the href image tag.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http5.png)
 
+## REPOSITORY CREATION
+
+Created a remote/cloud repository with the name WEB as shown below. After creation of remote repository we clone the repository to local machine by simply clicking on the clone or download button as shown in below figure. It simply opens the github desktop software clones the remote repository to local repository.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/repository%20creation.png)
+
+## FOLDERS IN LOCAL REPOSITORY
+
+Now we get remote repository to our local machine where we create some folder like source for storing coding part and documentation folder to store the outputs. 
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/Screenshot%20(35).png)
+
+## PUSHING THROUGH GITHUB DESKTOP
+
+Next step is to push these folders to remote repository. This is possible by using github desktop. As soon as it open it displays the changes you made and then by simply giving description and summary we can commit changes. next by clicking on the push button the local repository files are updated to remote repository. 
+
+## FOLDERS IN REMOTE/CLOUD RPOSITORY 
+
+After pushing the folders we can see the data along with the folders in the cloud repository as shown below.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/Screenshot%20(36).png)
+
 ***
 
 ## 2. CSS TASK
