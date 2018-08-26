@@ -43,4 +43,26 @@ and copying in the href image tag.
 
 In CSS task we have to design the home page of Google where the page should display the icons like images, sigin, menu button, notification bell icon, picture of the gmail account and recent tabs. This is achieved my styling the page with images and url links.
 
+The below images describe the code for above task. This image displays the first half code to design the Google home window. 
 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/css1.png)
+
+This is the second part  of the code for designing the Google home page where we used eight images to make as tabs. By placing all the images in one div that is one block... we can adjust  width, pixels and height and can arrange them in 4*2 form...which will look like recent tabs in Google home page.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/css2.png)
+
+The Output of the code after inserting notification bell icon, gmail profile picture and recent tabs.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/css3.png)
+
+***
+
+## 3. TIC TAC TOE
+
+Here we have to draw the tic tac toe game table using html and css. For this first we take the normal table and and then we take separate elements in the block and will provide the some classes. By applying changes to boarders by using specified classes we achieve the tic tac toe table as shown below..
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/tic2.png)
+
+The html code is to construct tic tac toe table is very simple as shown below. the main thing goes with styling to design tic tac toe table. 
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/tic1.png)
