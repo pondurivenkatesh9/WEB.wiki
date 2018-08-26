@@ -11,6 +11,7 @@ PATNER : Murali Krishna Sai Chukka
 ID     : 5
 
 ***
+***
 
 ## 1. HTTP TASK
 
@@ -37,6 +38,9 @@ and copying in the href image tag.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http5.png)
 
+***
+***
+
 ## REPOSITORY CREATION
 
 Created a remote/cloud repository with the name WEB as shown below. After creation of remote repository we clone the repository to local machine by simply clicking on the clone or download button as shown in below figure. It simply opens the github desktop software clones the remote repository to local repository.
@@ -60,6 +64,7 @@ After pushing the folders we can see the data along with the folders in the clou
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/Screenshot%20(36).png)
 
 ***
+***
 
 ## 2. CSS TASK
 
@@ -77,6 +82,7 @@ The Output of the code after inserting notification bell icon, gmail profile pic
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/css3.png)
 
+***
 ***
 
 ## 3. TIC TAC TOE
