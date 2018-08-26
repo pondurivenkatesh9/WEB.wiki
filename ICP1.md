@@ -37,4 +37,10 @@ and copying in the href image tag.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP1/DOCUMENTATION/http5.png)
 
+***
+
+## 2. CSS TASK
+
+In CSS task we have to design the home page of Google where the page should display the icons like images, sigin, menu button, notification bell icon, picture of the gmail account and recent tabs. This is achieved my styling the page with images and url links.
+
 
