@@ -45,11 +45,17 @@ Other operation is shown in below figures.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(114).png)
 
+## ToDo List Code Description
+
+In html page we write ng-repeat to perform the iterations of to list. That means it iterates and print the objects in the todolist. ng-bind is used to bind the new tasks to list.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(115).png)
+
+The main part is in the script file. In this code we initially provide some lists or tasks to print in the output by using $scope. Next $scope additem function is declared to add new tasks to todo list by using push operation. As soon as the item is pushed the cursor focus to input type text box by using focus function. By using splice function we can remove the task from list. Script is written in such away that all the tasks are in pending status at initial stage. By using the append and remove elements we update the pending status to done status and remove the pending status respectivily. Now by using updateAddTotal and UpdateRemoveTotal we vary the count of pending and completed tasks.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(116).png)
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(117).png)
+
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(118).png)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(119).png)
