@@ -55,12 +55,21 @@ The main part is in the script file. In this code we initially provide some list
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(116).png)
 
+## Calculator code Description
 
+In index.html we write code with many divs to create number buttons and operation buttons. Styling is applied to these buttons such away that they appear as calculator.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(118).png)
+
+While commimg to we declare the elementarray in which we display the numbers, operations and results. First we write clear function to clear the element array. Now we write code for addition and other operations by using parseint.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(119).png)
 
+Now we write code for symbols for which symbol which operation is to be performed. This is done by writing switch cases. While it comes to equalsto symbol It undergoes the calculation function.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(120).png)
+
+Calculation function is described to operate operations and it uses for loop to do so as shown in below figure.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP4/DOCUMENTATION/Screenshot%20(121).png)
 
