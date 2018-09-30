@@ -37,6 +37,8 @@ Second book details are added to cloud.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(128).png)
 
+## Updating Book details
+
 Now coming to updating the book details we use Update method. Here we filter the id of a book with existing book ids and then we pass the book details and then we update the book details. The code description is below.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(135).png)
@@ -50,6 +52,8 @@ Here i am changing the  second book copies number and clicking on save edit butt
 The same update is printed in the mongo lab as shown below.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(130).png)
+
+## Deleting the book details
 
 Now we have to perform the delete operation Which means when we click on the delete button the book details should be removed from web page and cloud. To perform this operation we used deleteone method. Here i am directly passing the id of the book and by using the deleteone method i am deleting the book details form both web page and cloud. The cod esnippets are below.
 
