@@ -21,6 +21,8 @@ By giving valid details of book the user clicks on the add button which adds the
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(133).png)
 
+### outputs of post method
+
 The following image shows the addition of book details to web page.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(125).png)
@@ -45,6 +47,8 @@ Now coming to updating the book details we use Update method. Here we filter the
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(136).png)
 
+### Outputs for update method
+
 Here i am changing the  second book copies number and clicking on save edit button which saves the edited data. By refreshing we can see that the data is updated in the web application.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(129).png)
@@ -60,6 +64,8 @@ Now we have to perform the delete operation Which means when we click on the del
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(137).png)
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(138).png)
+
+### Outputs for delete method
 
 The below figure shows the deletion of first book details from the list. By clicking on the delete button the first book details are deleted from the list. 
 
