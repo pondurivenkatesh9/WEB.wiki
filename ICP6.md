@@ -57,8 +57,10 @@ Now we have to perform the delete operation Which means when we click on the del
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(138).png)
 
-The below figure shows the deletion of first book deletion 
+The below figure shows the deletion of first book details from the list. By clicking on the delete button the first book details are deleted from the list. 
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(131).png)
+
+The same repeated in the mongo labs where the first book details are deleted.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP6/documentation/Screenshot%20(132).png)
