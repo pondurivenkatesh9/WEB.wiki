@@ -1,14 +1,16 @@
-## Name : Venkatesh Ponduri
+### Name : Venkatesh Ponduri
 
-## Class Id : 23
+### Class Id : 23
 
-## Mail : vpb2f@mail.umkc.edu
+### Mail : vpb2f@mail.umkc.edu
 
-## code : https://github.com/pondurivenkatesh9/WEB/tree/master/ICP7
+### code : https://github.com/pondurivenkatesh9/WEB/tree/master/ICP7
 
 ***
 
-## The aim of ICP7 is to implement Drag, Drop, Zoomable, Collapsible Tree with auto-sizing using D3.js. The below figure describes the output obtained by using D3.js.
+## Objective 
+
+The aim of ICP7 is to implement Drag, Drop, Zoomable, Collapsible Tree with auto-sizing using D3.js. The below figure describes the output obtained by using D3.js.
 
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(140).png)
