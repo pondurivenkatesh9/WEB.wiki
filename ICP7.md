@@ -15,9 +15,21 @@ The aim of ICP7 is to implement Drag, Drop, Zoomable, Collapsible Tree with auto
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(140).png)
 
+## Zoom In and Out
+
+After loading json data into tree using D3.js we have to perform the zoom in and zoom out operation using D3.js zoom function. The code is shown in the below figure. Here i have defined the zoom function and defined zoom listeners which call the zoom function on zoom event. 
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(146).png)
+
+## Zoom In and Out Outputs
+ 
+The below images shows the Zoom in and Zoom out of the graph without changing the page size of the web browser.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(141).png)
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(142).png)
+
+
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(143).png)
 
