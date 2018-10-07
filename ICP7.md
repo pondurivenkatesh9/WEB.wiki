@@ -8,9 +8,8 @@
 
 ***
 
-## implement Drag, Drop, Zoomable, Collapsible Tree with auto-sizing using D3.js.
+## The aim of ICP7 is to implement Drag, Drop, Zoomable, Collapsible Tree with auto-sizing using D3.js. The below figure describes the output obtained by using D3.js.
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(139).png)
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ICP7/DOCUMENTATION/Screenshot%20(140).png)
 
