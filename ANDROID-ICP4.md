@@ -16,10 +16,21 @@ By clicking on the icon the user gets latitude and longitude of the location. Th
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/3.jpeg)
 
+### Camera 
+
+By clicking on camera the user gets popup of applications which have camera access. Just by choosing one application we are directed to camera and can take a picture. 
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/4.jpeg)
+
+By clicking on ok text the image is converted into bitmap and stored in the image view as shown below.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/5.jpeg)
+
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/6.jpeg)
+
+
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/7.jpeg)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/8.jpeg)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP4/DOCUMENTATION/9.jpeg)
