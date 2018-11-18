@@ -18,7 +18,7 @@ Employee details are saved in the application.
 
 ## Updating Employee details
 
-Updating of employee details is possible by using the primary key 
+Updating of employee details is possible by using the primary key. Here i am getting details of employee and updating them with update method from unique Id.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/04.jpg)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/05.jpg)
