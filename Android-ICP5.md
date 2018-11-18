@@ -2,7 +2,7 @@
 
 ## Class Id : 23
 
-## This wiki presentation is about the icp5. In this there are two task, one is SQLite and second is Firebase. In first task we have code for adding the employee details to page in application. The task is to do update and delete the added employee details like name and mobile number. The below figure shows the main activity of the application where we have add sign which helps in changing from one intent to other intent where we can add employee details like name and mobile number. 
+This wiki presentation is about the icp5. In this there are two task, one is SQLite and second is Firebase. In first task we have code for adding the employee details to page in application. The task is to do update and delete the added employee details like name and mobile number. The below figure shows the main activity of the application where we have add sign which helps in changing from one intent to other intent where we can add employee details like name and mobile number. 
 
 ## Adding employee details
 
