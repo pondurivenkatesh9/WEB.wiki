@@ -20,6 +20,8 @@ Employee details are saved in the application.
 
 Updating of employee details is possible by using the primary key. Here i am getting details of employee and updating them with update method from unique Id.
 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/update%20code.PNG)
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/04.jpg)
 
 Here i have updated name of the employee.
@@ -29,6 +31,8 @@ Here i have updated name of the employee.
 ## Deleting employee Id
 
 Here the employee details is deleted by clocking on the delete button. Here i am getting details of employee by id and deleting them by calling delete method.The screenshot below shows the deletion of employee details.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/delete%20code.PNG)
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/06.jpg)
 
@@ -55,5 +59,7 @@ The name of the employee is updated.
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/11.jpg)
 
 By clicking on the Logout button the user is directed to login activity where the user have to sign in again to use application.
+
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/logout%20code.PNG)
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/12.jpg)
