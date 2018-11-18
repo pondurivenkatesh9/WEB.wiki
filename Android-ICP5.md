@@ -21,8 +21,21 @@ Employee details are saved in the application.
 Updating of employee details is possible by using the primary key. Here i am getting details of employee and updating them with update method from unique Id.
 
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/04.jpg)
+
+Here i have updated name of the employee.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/05.jpg)
+
+## Deleting employee Id
+
+Here the employee details is deleted by clocking on the delete button. Here i am getting details of employee by id and deleting them by calling delete method.The screenshot below shows the deletion of employee details.
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/06.jpg)
+
+## Firebase
+
+
+
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/07.jpg)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/08.jpg)
 ![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP5/DOCUMENTATION/09.jpg)
