@@ -50,7 +50,7 @@ The output for the same is shown below.
 
 Now the event is saved to calendar as shown below.
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/05.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/06.jpg) 
 
 
 ## 5. Generate signed APK for the source code.
@@ -61,15 +61,15 @@ SelectBuild → Generate Signed APK(Android Packaging Kit)from your Android stud
 
 ChooseCreate new key storeto store your application
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/06.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/07.jpg) 
 
 Mention all the details and Give File name for key store Path
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/07.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/08.jpg) 
 
 Clock on next and finish. Then the signed APK is generated and notification is shown as shown in below figure
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/08.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/09.jpg) 
 
 
 
