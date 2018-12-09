@@ -61,15 +61,15 @@ SelectBuild → Generate Signed APK(Android Packaging Kit)from your Android stud
 
 ChooseCreate new key storeto store your application
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/07.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/07.png) 
 
 Mention all the details and Give File name for key store Path
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/08.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/08.png) 
 
 Clock on next and finish. Then the signed APK is generated and notification is shown as shown in below figure
 
-![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/09.jpg) 
+![](https://github.com/pondurivenkatesh9/WEB/blob/master/ANDROID/ICP7/DOCUMENTATION/09.png) 
 
 
 
